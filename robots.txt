@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sebasnuta.github.io/petals-by-emily/sitemap.xml
+Sitemap: https://petalsbyemily.com/sitemap.xml
